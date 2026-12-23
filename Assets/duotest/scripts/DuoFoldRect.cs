@@ -1,6 +1,6 @@
 using System.Runtime.InteropServices;
 
-namespace duotest
+namespace DuoHinge
 {
     [StructLayout(LayoutKind.Sequential)]
     public struct DuoFoldRect
@@ -11,5 +11,7 @@ namespace duotest
         public float height;
         [MarshalAs(UnmanagedType.U1)]
         public bool isActive;
+
+        public override readonly string ToString() => $"x: {x}\ny: {y}\nwidth: {width}\nheight: {height}\nisActive: {isActive}";
     }
 }

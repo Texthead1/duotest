@@ -9,3 +9,4 @@ EditorBuildSettings:
     path: Assets/duotest/scenes/duotest.unity
     guid: b2eeff9a5672a404e9a7aa7921b52aec
   m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0

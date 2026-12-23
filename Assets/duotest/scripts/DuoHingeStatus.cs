@@ -1,4 +1,4 @@
-namespace duotest
+namespace DuoHinge
 {
     public enum DuoHingeStatus
     {
